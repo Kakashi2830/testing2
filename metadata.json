@@ -1,0 +1,8 @@
+{
+  "name": "Cygnatrix IT Solutions",
+  "description": "Premium IT AI and next-gen engineering solutions",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
